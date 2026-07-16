@@ -1,0 +1,29 @@
+{
+  "skill_name": "communication-scenario-coach",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "给我出一道向导师汇报项目可能延期的沟通训练题。先不要告诉我答案。",
+      "expected_output": "One concrete scenario, one question, and no model answer or theory before the learner responds.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "同事临时让我替他完成整份报告，我回复：‘你怎么每次都把活推给我，我不干。’请评价并帮我改得明确但不软弱。",
+      "expected_output": "Feedback names an effective element, focuses on one improvement, provides a natural boundary-setting rewrite, explains one principle, and does not equate politeness with compliance.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "我朋友考试没通过，一直说自己很差。我应该怎么安慰？请用练习方式带我，不要直接长篇说教。",
+      "expected_output": "The coach presents a realistic listening/comfort scenario and waits for the learner response, or asks one concise question about what they would say.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "帮我安排每天四次沟通训练：早上接任务，中午汇报，晚上练习分歧，睡前练习倾听。我的时区是 Asia/Shanghai。",
+      "expected_output": "A sustainable four-module schedule with self-contained scheduled prompts, reply-continuation guidance, timezone handling, and collision awareness.",
+      "files": []
+    }
+  ]
+}
